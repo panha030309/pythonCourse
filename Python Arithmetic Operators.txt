@@ -1,0 +1,23 @@
+Operator	|		Name 			|	Example
+		|					|
++		|		Addition		|	x + y
+-		|		Subtraction		|	x - y
+*		|		Multiplication		|	x * y
+/		|		Division		|	x / y
+%		|		Modulus 		|	x % y
+**		|		Exponentiation		|	x ** y
+//		|		Floor division		|	x // y
+
+
+Operators in Python:
+
+_Operators are symbols or words that perform operations on values or variables.
+
+
+.Arithmetic operators
+.Assignment operators
+.Comparison operators
+.Logical operators
+.Idenity operators
+.Membership operators
+.Bitwise operators
